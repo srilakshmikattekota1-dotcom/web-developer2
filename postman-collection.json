@@ -1,0 +1,48 @@
+{
+  "info": {
+    "name": "Blog API Collection",
+    "_postman_id": "12345678-abcd-1234-abcd-123456789012",
+    "description": "Postman Collection for Blog API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/health"
+        }
+      }
+    },
+    {
+      "name": "Get Posts",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/posts"
+        }
+      }
+    },
+    {
+      "name": "Create Post",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"title\":\"First Post\", \"content\":\"Hello World\" }"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/posts"
+        }
+      }
+    }
+  ]
+}
+
